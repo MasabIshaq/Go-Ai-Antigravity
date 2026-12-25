@@ -1,3 +1,4 @@
+#You can check the UI live on **Go Ai Website** [https:// goai.pp.ua]
 # Go Ai
 
 A ChatGPT-style chatbot powered by z.ai, built with Python (FastAPI) and a streaming web UI.
