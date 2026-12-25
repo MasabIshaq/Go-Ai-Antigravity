@@ -1,5 +1,5 @@
 # You can check the UI live on
-**Go Ai Website** [https:// goai.pp.ua]
+**Go Ai Website** [https://askgoai.pp.ua]
 
 # Go Ai
 
