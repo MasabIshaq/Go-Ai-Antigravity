@@ -1,6 +1,6 @@
 # Go Ai
 
-A ChatGPT-style chatbot powered by [OpenRouter](https://openrouter.ai/), built with Python (FastAPI) and a streaming web UI.
+A ChatGPT-style chatbot powered by z.ai, built with Python (FastAPI) and a streaming web UI.
 
 ## Features
 
@@ -11,7 +11,7 @@ A ChatGPT-style chatbot powered by [OpenRouter](https://openrouter.ai/), built w
 
 ## Setup
 
-1. **Get an OpenRouter API key** from [openrouter.ai/keys](https://openrouter.ai/keys).
+1. **Get an z.ai API key** from [https://z.ai/manage-apikey/api key-list] .
 
 2. **Install dependencies:**
 
@@ -28,7 +28,7 @@ pip install -r requirements.txt
 copy .env.example .env
 ```
 
-Edit `.env` and set your `OPENROUTER_API_KEY`.
+Edit `.env` and set your `Z.ai_API_KEY`.
 
 4. **Run the app:**
 
